@@ -8,6 +8,14 @@ http://127.0.0.1:8000/users/
 http://127.0.0.1:8000/gallery/
 ```
 
+## Endpoints no listados:
+
+```
+http://127.0.0.1:8000/exercises/recommended/(?P<subject>\w+)
+http://127.0.0.1:8000/users/teachers/register
+http://127.0.0.1:8000/users/students/register
+http://127.0.0.1:8000/users/me/
+```
 
 ## API de material
 
