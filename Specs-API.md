@@ -14,3 +14,4 @@
     "text": "JSON en forma de string con schema de entries."
 }
 ```
+Refererirse a los [schemas](https://github.com/MacchiatoIdeas/backend/wiki/Schemas#schemas).
