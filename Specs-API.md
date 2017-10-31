@@ -6,6 +6,8 @@
 
 (Debería ser profe para que funcione esto)
 
+#### Creación (`POST`)
+
 ```json
 {
     "unit": <id_unidad>,
@@ -14,4 +16,5 @@
     "text": "JSON en forma de string con schema de entries."
 }
 ```
+
 Refererirse a los [schemas](https://github.com/MacchiatoIdeas/backend/wiki/Schemas#schemas).
