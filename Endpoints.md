@@ -1,11 +1,12 @@
 ## Endpoints root:
 
-`http://127.0.0.1:8000/material/`
-`http://127.0.0.1:8000/exercises/`
-`http://127.0.0.1:8000/courses/`
-`http://127.0.0.1:8000/users/`
-`http://127.0.0.1:8000/gallery/`
-
+```
+http://127.0.0.1:8000/material/
+http://127.0.0.1:8000/exercises/
+http://127.0.0.1:8000/courses/
+http://127.0.0.1:8000/users/
+http://127.0.0.1:8000/gallery/
+```
 
 
 ## API de material
