@@ -11,7 +11,7 @@
 ```json
 {
     "unit": <id_unidad>,
-    "subtitle": "Texto subtítulo",
+    "title": "Texto subtítulo",
     "summary": "Texto sumario",
     "text": "JSON en forma de string con schema de entries."
 }
