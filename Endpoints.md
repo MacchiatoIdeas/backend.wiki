@@ -12,6 +12,7 @@ http://127.0.0.1:8000/gallery/
 
 ```
 http://127.0.0.1:8000/exercises/recommended/(?P<subject>\w+)
+http://127.0.0.1:8000/exercises/myanswers/(?P<id_ejercicio>[0-9]+)
 http://127.0.0.1:8000/users/teachers/register
 http://127.0.0.1:8000/users/students/register
 http://127.0.0.1:8000/users/me/
